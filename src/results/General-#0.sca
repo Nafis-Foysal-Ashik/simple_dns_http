@@ -1,0 +1,338 @@
+version 3
+run General-0-20251030-10:01:17-12428
+attr configname General
+attr datetime 20251030-10:01:17
+attr datetimef 20251030-100117
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network simple_dns_http.SimpleNet
+attr processid 12428
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network simple_dns_http.SimpleNet
+config sim-time-limit 10s
+
+par SimpleNet.r1.wan$o[0].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.r1.wan$o[0].channel disabled false
+attr mutable ""
+par SimpleNet.r1.wan$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.r1.wan$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.r1.wan$o[0].channel ber 0
+attr mutable ""
+par SimpleNet.r1.wan$o[0].channel per 0
+attr mutable ""
+par SimpleNet.r2.wan$o[0].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.r2.wan$o[0].channel disabled false
+attr mutable ""
+par SimpleNet.r2.wan$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.r2.wan$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.r2.wan$o[0].channel ber 0
+attr mutable ""
+par SimpleNet.r2.wan$o[0].channel per 0
+attr mutable ""
+par SimpleNet.r1.lan$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.r1.lan$o.channel disabled false
+attr mutable ""
+par SimpleNet.r1.lan$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.r1.lan$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.r1.lan$o.channel ber 0
+attr mutable ""
+par SimpleNet.r1.lan$o.channel per 0
+attr mutable ""
+par SimpleNet.s1.ethg$o[0].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s1.ethg$o[0].channel disabled false
+attr mutable ""
+par SimpleNet.s1.ethg$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s1.ethg$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s1.ethg$o[0].channel ber 0
+attr mutable ""
+par SimpleNet.s1.ethg$o[0].channel per 0
+attr mutable ""
+par SimpleNet.pc1.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.pc1.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.pc1.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.pc1.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.pc1.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.pc1.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s1.ethg$o[1].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s1.ethg$o[1].channel disabled false
+attr mutable ""
+par SimpleNet.s1.ethg$o[1].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s1.ethg$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s1.ethg$o[1].channel ber 0
+attr mutable ""
+par SimpleNet.s1.ethg$o[1].channel per 0
+attr mutable ""
+par SimpleNet.pc2.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.pc2.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.pc2.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.pc2.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.pc2.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.pc2.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s1.ethg$o[2].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s1.ethg$o[2].channel disabled false
+attr mutable ""
+par SimpleNet.s1.ethg$o[2].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s1.ethg$o[2].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s1.ethg$o[2].channel ber 0
+attr mutable ""
+par SimpleNet.s1.ethg$o[2].channel per 0
+attr mutable ""
+par SimpleNet.r2.lan$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.r2.lan$o.channel disabled false
+attr mutable ""
+par SimpleNet.r2.lan$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.r2.lan$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.r2.lan$o.channel ber 0
+attr mutable ""
+par SimpleNet.r2.lan$o.channel per 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[0].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s2.ethg$o[0].channel disabled false
+attr mutable ""
+par SimpleNet.s2.ethg$o[0].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s2.ethg$o[0].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s2.ethg$o[0].channel ber 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[0].channel per 0
+attr mutable ""
+par SimpleNet.dns.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.dns.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.dns.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.dns.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.dns.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.dns.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[1].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s2.ethg$o[1].channel disabled false
+attr mutable ""
+par SimpleNet.s2.ethg$o[1].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s2.ethg$o[1].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s2.ethg$o[1].channel ber 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[1].channel per 0
+attr mutable ""
+par SimpleNet.http.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.http.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.http.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.http.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.http.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.http.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[2].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s2.ethg$o[2].channel disabled false
+attr mutable ""
+par SimpleNet.s2.ethg$o[2].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s2.ethg$o[2].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s2.ethg$o[2].channel ber 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[2].channel per 0
+attr mutable ""
+par SimpleNet.dhcp.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.dhcp.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.dhcp.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.dhcp.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.dhcp.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.dhcp.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[3].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s2.ethg$o[3].channel disabled false
+attr mutable ""
+par SimpleNet.s2.ethg$o[3].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s2.ethg$o[3].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s2.ethg$o[3].channel ber 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[3].channel per 0
+attr mutable ""
+par SimpleNet.evil.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.evil.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.evil.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.evil.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.evil.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.evil.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[4].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s2.ethg$o[4].channel disabled false
+attr mutable ""
+par SimpleNet.s2.ethg$o[4].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s2.ethg$o[4].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s2.ethg$o[4].channel ber 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[4].channel per 0
+attr mutable ""
+par SimpleNet.malicious.ppp$o.channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.malicious.ppp$o.channel disabled false
+attr mutable ""
+par SimpleNet.malicious.ppp$o.channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.malicious.ppp$o.channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.malicious.ppp$o.channel ber 0
+attr mutable ""
+par SimpleNet.malicious.ppp$o.channel per 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[5].channel typename "\"simple_dns_http.P2P\""
+par SimpleNet.s2.ethg$o[5].channel disabled false
+attr mutable ""
+par SimpleNet.s2.ethg$o[5].channel delay 0.0002s
+attr mutable ""
+attr unit s
+par SimpleNet.s2.ethg$o[5].channel datarate 1e+08bps
+attr mutable ""
+attr unit bps
+par SimpleNet.s2.ethg$o[5].channel ber 0
+attr mutable ""
+par SimpleNet.s2.ethg$o[5].channel per 0
+attr mutable ""
+par SimpleNet.r1 typename "\"simple_dns_http.Router\""
+par SimpleNet.r1 ripInterval 5s
+attr unit s
+par SimpleNet.r1 localServers "\"\""
+par SimpleNet.r1 numWAN 1
+par SimpleNet.s1 typename "\"simple_dns_http.Switch\""
+par SimpleNet.s1 numPorts 3
+par SimpleNet.pc1 typename "\"simple_dns_http.PC\""
+par SimpleNet.pc1 dhcpServerAddr 254
+par SimpleNet.pc1 dnsAddr 253
+par SimpleNet.pc1 dnsQuery "\"kuet.ac.bd\""
+par SimpleNet.pc1 startAt 1s
+attr unit s
+par SimpleNet.pc2 typename "\"simple_dns_http.PC\""
+par SimpleNet.pc2 dhcpServerAddr 254
+par SimpleNet.pc2 dnsAddr 253
+par SimpleNet.pc2 dnsQuery "\"kuet.ac.bd\""
+par SimpleNet.pc2 startAt 1.1s
+attr unit s
+par SimpleNet.r2 typename "\"simple_dns_http.Router\""
+par SimpleNet.r2 ripInterval 5s
+attr unit s
+par SimpleNet.r2 localServers "\"250,251,252,253,254\""
+par SimpleNet.r2 numWAN 1
+par SimpleNet.s2 typename "\"simple_dns_http.Switch\""
+par SimpleNet.s2 numPorts 6
+par SimpleNet.dns typename "\"simple_dns_http.DNS\""
+par SimpleNet.dns address 253
+par SimpleNet.dns answerAddr 252
+par SimpleNet.http typename "\"simple_dns_http.HTTP\""
+par SimpleNet.http address 252
+par SimpleNet.http serviceTime 0.005s
+attr unit s
+par SimpleNet.http pageSizeBytes 20000
+par SimpleNet.http mss 1000
+par SimpleNet.dhcp typename "\"simple_dns_http.DHCP\""
+par SimpleNet.dhcp address 254
+par SimpleNet.dhcp startIP 1
+par SimpleNet.dhcp endIP 254
+par SimpleNet.dhcp reservedIPs "\"250,251,252,253,254\""
+par SimpleNet.evil typename "\"simple_dns_http.HTTP\""
+par SimpleNet.evil address 251
+par SimpleNet.evil serviceTime 0.005s
+attr unit s
+par SimpleNet.evil pageSizeBytes 1000
+par SimpleNet.evil mss 1000
+par SimpleNet.malicious typename "\"simple_dns_http.MaliciousDNS\""
+par SimpleNet.malicious address 250
+par SimpleNet.malicious fakeAnswerAddr 251
+par SimpleNet.malicious realDnsServerAddr 253
+par SimpleNet typename "\"simple_dns_http.SimpleNet\""
+par SimpleNet dnsIP 253
+par SimpleNet httpIP 252
+par SimpleNet dhcpIP 254
+par SimpleNet evilIP 251
+par SimpleNet attackerIP 250
+
